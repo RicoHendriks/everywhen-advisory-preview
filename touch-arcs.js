@@ -22,7 +22,8 @@
     ['.about-hero','.about-hero-orbits i','motion',[[18,13,0],[13,9,0],[8,6,0]]],
     ['.consult-hero','.consult-hero-orbits i','motion',[[17,12,0],[12,9,0],[8,6,0]],true],
     ['.how-hero','.how-orbits i','motion',[[16,12,0],[11,8,0],[7,5,0]],true],
-    ['.how-contact','.how-contact','motion',[[38,26,0]],true]
+    ['.how-contact','.how-contact','motion',[[38,26,0]],true],
+    ['[data-arc-field]','.ambient-arc i','ambient',[[24,17,.015],[16,11,-.012],[24,17,.015],[16,11,-.012]],true]
   ];
   const write=(element,prefix,x,y,move)=>{
     const [horizontal,vertical,shape]=move;

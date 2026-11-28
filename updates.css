@@ -421,3 +421,21 @@ footer{padding-bottom:120px}
 .ew-motion-pending{opacity:0;transform:translate3d(0,14px,0);transition:opacity .5s ease,transform .5s cubic-bezier(.2,.65,.3,1)}
 .ew-motion-pending.ew-motion-visible{opacity:1;transform:translate3d(0,0,0)}
 @media(prefers-reduced-motion:reduce){.ew-motion-pending{opacity:1;transform:none;transition:none}}
+[data-arc-field]{position:relative;isolation:isolate;overflow:hidden}
+[data-arc-field]>.wrap{position:relative;z-index:1}
+[data-arc-field]>.ambient-arc{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+[data-arc-field]>.ambient-arc i{position:absolute;display:block;top:50%;right:-170px;width:520px;height:520px;margin-top:-260px;border:1px solid rgba(25,163,151,.25);border-radius:50%;transform:translate3d(var(--ambient-x,0px),var(--ambient-y,0px),0) scale(var(--ambient-sx,1),var(--ambient-sy,1));transition:transform .42s cubic-bezier(.2,.7,.2,1)}
+[data-arc-field]>.ambient-arc i:nth-child(2){right:-75px;width:350px;height:350px;margin-top:-175px;border-color:rgba(25,163,151,.19)}
+[data-arc-side="left"]>.ambient-arc i{left:-170px;right:auto}
+[data-arc-side="left"]>.ambient-arc i:nth-child(2){left:-75px;right:auto}
+[data-arc-tone="dark"]>.ambient-arc i{border-color:rgba(111,215,201,.34)}
+[data-arc-tone="dark"]>.ambient-arc i:nth-child(2){border-color:rgba(111,215,201,.23)}
+.policy-page[data-arc-field]>.ambient-arc{inset:auto 0 auto;height:410px}
+.policy-page[data-arc-field]>.ambient-arc-policy-top{top:45px}
+.policy-page[data-arc-field]>.ambient-arc-policy-lower{top:58%}
+.policy-page[data-arc-field]>.ambient-arc-policy-lower i{left:-170px;right:auto}
+.policy-page[data-arc-field]>.ambient-arc-policy-lower i:nth-child(2){left:-75px;right:auto}
+.policy-page[data-arc-field]>.ambient-arc i{border-color:rgba(25,163,151,.16)}
+.policy-page[data-arc-field]>.ambient-arc i:nth-child(2){border-color:rgba(25,163,151,.12)}
+@media(max-width:700px){[data-arc-field]>.ambient-arc i{right:-125px;width:360px;height:360px;margin-top:-180px}[data-arc-field]>.ambient-arc i:nth-child(2){right:-55px;width:255px;height:255px;margin-top:-128px}[data-arc-side="left"]>.ambient-arc i,.policy-page[data-arc-field]>.ambient-arc-policy-lower i{left:-125px;right:auto}[data-arc-side="left"]>.ambient-arc i:nth-child(2),.policy-page[data-arc-field]>.ambient-arc-policy-lower i:nth-child(2){left:-55px;right:auto}}
+@media(prefers-reduced-motion:reduce){[data-arc-field]>.ambient-arc i{transition:none;transform:none}}
