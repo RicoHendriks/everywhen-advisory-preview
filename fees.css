@@ -3,3 +3,7 @@
 .fees-nav-inner{scrollbar-width:none}.fees-nav-inner::-webkit-scrollbar{display:none}@media(max-width:640px){.fees-extras{grid-template-columns:minmax(0,1fr)}.fees-extras>*{min-width:0}.fees-extras table{table-layout:fixed}.fees-extras th:last-child{text-align:right}.fees-extras td:last-child{white-space:normal;overflow-wrap:anywhere}}
 .fees-orbit{transform:translate3d(var(--touch-x,0px),var(--touch-y,0px),0);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
 @media(prefers-reduced-motion:reduce){.fees-orbit{transition:none;transform:none}}
+.fees-hero .fees-orbit{border-color:rgba(25,163,151,.34);transform:translate3d(var(--touch-x,0px),var(--touch-y,0px),0) scale(var(--touch-scale,1));transition:transform .32s cubic-bezier(.2,.7,.2,1)}
+.fees-hero .fees-orbit:after{border-color:rgba(25,163,151,.3);transform:translate3d(var(--touch-inner-x,0px),var(--touch-inner-y,0px),0);transition:transform .42s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:700px){.fees-hero .fees-orbit{right:-325px;top:-260px}}
+@media(prefers-reduced-motion:reduce){.fees-hero .fees-orbit,.fees-hero .fees-orbit:after{transition:none;transform:none}}

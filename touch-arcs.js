@@ -16,7 +16,7 @@
     ['.auto-hero','.auto-hero-orbits i','auto',[[17,17,0],[11,11,0],[7,7,0]]],
     ['.auto-why','.auto-why-orbits i','auto',[[17,17,0],[11,11,0],[7,7,0]]],
     ['.industry-card-wide','.industry-card-wide','wide',[[13,10,.012]]],
-    ['.fees-hero','.fees-orbit','fees',[[15,10,0]],true],
+    ['.fees-hero','.fees-orbit','fees',[[42,30,.025]],true],
     ['.about-hero','.about-hero-orbits i','motion',[[18,13,0],[13,9,0],[8,6,0]]],
     ['.consult-hero','.consult-hero-orbits i','motion',[[17,12,0],[12,9,0],[8,6,0]],true],
     ['.how-hero','.how-orbits i','motion',[[16,12,0],[11,8,0],[7,5,0]],true]
@@ -36,6 +36,9 @@
     }else if(prefix==='fees'){
       element.style.setProperty('--touch-x',(x*horizontal).toFixed(1)+'px');
       element.style.setProperty('--touch-y',(y*vertical).toFixed(1)+'px');
+      element.style.setProperty('--touch-inner-x',(-x*28).toFixed(1)+'px');
+      element.style.setProperty('--touch-inner-y',(-y*20).toFixed(1)+'px');
+      element.style.setProperty('--touch-scale',(1+x*shape).toFixed(3));
     }else{
       element.style.setProperty('--'+prefix+'-x',(x*horizontal).toFixed(1)+'px');
       element.style.setProperty('--'+prefix+'-y',(y*vertical).toFixed(1)+'px');
