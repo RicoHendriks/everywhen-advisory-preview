@@ -409,3 +409,4 @@ footer{padding-bottom:120px}
 @media(prefers-reduced-motion:reduce){.hero .orbit,.home-arc{animation:none;transition:none;transform:none}}
 
 .cookie-banner{z-index:10000;max-height:min(65vh,420px);overflow-y:auto;overscroll-behavior:contain}.cookie-actions{align-items:stretch}.cookie-actions button{min-height:44px;min-width:92px;font-size:12px}.cookie-actions button:focus-visible{outline:3px solid #20aa9d;outline-offset:3px}@media(max-width:700px){.cookie-banner{padding-bottom:env(safe-area-inset-bottom,0px)}.cookie-banner-inner{padding-top:18px;padding-bottom:18px}.cookie-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cookie-actions button{width:100%;min-height:48px}}
+@media(max-width:700px){body.mobile-nav-open .review-widget,body.mobile-nav-open .floating-contact{visibility:hidden;pointer-events:none}}
