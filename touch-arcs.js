@@ -10,6 +10,7 @@
     ['.accounting-fit-intro','.accounting-fit-orbit','fit',[[9,7,.022],[6,5,-.017]]],
     ['.accounting-paul','.accounting-paul-orbit','paul',[[15,11,.025],[11,8,-.018],[7,5,.015]]],
     ['.accounting-start','.accounting-start-orbit','start',[[16,11,.025],[11,8,-.018],[7,5,.015]]],
+    ['.accounting-work-grid article','.scope-scene','scope',[[13,9,0]],true],
     ['.overview-hero','.overview-orbit','overview',[[14,10,0],[10,7,0],[6,4,0]]],
     ['.overview-combine','.overview-combine-orbit','overview',[[11,8,0],[7,5,0]],true],
     ['.overview-contact','.overview-contact-orbit','overview',[[14,10,0],[9,7,0]],true],
@@ -17,9 +18,11 @@
     ['.auto-why','.auto-why-orbits i','auto',[[17,17,0],[11,11,0],[7,7,0]]],
     ['.industry-card-wide','.industry-card-wide','wide',[[13,10,.012]]],
     ['.fees-hero','.fees-orbit','fees',[[42,30,.025]],true],
+    ['.fees-quote','.fees-quote','motion',[[38,26,0]],true],
     ['.about-hero','.about-hero-orbits i','motion',[[18,13,0],[13,9,0],[8,6,0]]],
     ['.consult-hero','.consult-hero-orbits i','motion',[[17,12,0],[12,9,0],[8,6,0]],true],
-    ['.how-hero','.how-orbits i','motion',[[16,12,0],[11,8,0],[7,5,0]],true]
+    ['.how-hero','.how-orbits i','motion',[[16,12,0],[11,8,0],[7,5,0]],true],
+    ['.how-contact','.how-contact','motion',[[38,26,0]],true]
   ];
   const write=(element,prefix,x,y,move)=>{
     const [horizontal,vertical,shape]=move;
@@ -39,6 +42,11 @@
       element.style.setProperty('--touch-inner-x',(-x*28).toFixed(1)+'px');
       element.style.setProperty('--touch-inner-y',(-y*20).toFixed(1)+'px');
       element.style.setProperty('--touch-scale',(1+x*shape).toFixed(3));
+    }else if(prefix==='scope'){
+      element.style.setProperty('--scope-x',(x*horizontal).toFixed(1)+'px');
+      element.style.setProperty('--scope-y',(y*vertical).toFixed(1)+'px');
+      element.style.setProperty('--scope-inner-x',(-x*8).toFixed(1)+'px');
+      element.style.setProperty('--scope-inner-y',(-y*6).toFixed(1)+'px');
     }else{
       element.style.setProperty('--'+prefix+'-x',(x*horizontal).toFixed(1)+'px');
       element.style.setProperty('--'+prefix+'-y',(y*vertical).toFixed(1)+'px');
@@ -47,8 +55,7 @@
     }
   };
   for(const [areaSelector,arcSelector,prefix,moves,pointer] of settings){
-    const area=document.querySelector(areaSelector);
-    if(!area)continue;
+    for(const area of document.querySelectorAll(areaSelector)){
     const arcs=[...(area.matches(arcSelector)?[area]:[]),...area.querySelectorAll(arcSelector)];
     const mobileImage=area.querySelector('.hero-mobile-media');
     if(!arcs.length&&!mobileImage)continue;
@@ -89,6 +96,7 @@
         if(frame)cancelAnimationFrame(frame);
         frame=requestAnimationFrame(()=>{apply(0,0);frame=0});
       });
+    }
     }
   }
 })();

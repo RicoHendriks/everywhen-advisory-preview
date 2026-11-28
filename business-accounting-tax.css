@@ -348,3 +348,7 @@
 .service-scope-fee .accounting-price-action:hover{color:#0c5e59;border-bottom-color:currentColor}
 @media(max-width:1050px){.service-scope-grid{gap:30px}.service-scope .accounting-fit-intro{min-height:620px;padding:28px 30px}.service-scope-fee{grid-template-columns:1fr 1.5fr;gap:18px}.service-scope-fee .accounting-price-action{grid-column:2;justify-self:start}}
 @media(max-width:700px){.service-scope{padding:52px 0}.service-scope-grid{grid-template-columns:1fr;gap:24px}.service-scope .accounting-fit-intro{min-height:305px;padding:25px 27px}.service-scope-lede{font-size:14px;margin-bottom:16px}.service-scope-steps>li{padding:15px 16px;gap:12px}.service-scope-fee{grid-template-columns:1fr;gap:9px;margin-top:18px;padding:20px 22px}.service-scope-fee .accounting-price-action{grid-column:auto;margin-top:4px}}
+.scope-scene::before,.scope-scene::after{animation:none;transition:transform .32s cubic-bezier(.2,.7,.2,1)}
+.scope-scene::before{transform:translate3d(var(--scope-x,0px),var(--scope-y,0px),0)}
+.scope-scene::after{transform:translate3d(var(--scope-inner-x,0px),var(--scope-inner-y,0px),0)}
+@media(prefers-reduced-motion:reduce){.scope-scene::before,.scope-scene::after{transition:none;transform:none}}
