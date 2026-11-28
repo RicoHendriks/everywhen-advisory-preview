@@ -11,17 +11,22 @@
     ['.accounting-paul','.accounting-paul-orbit','paul',[[15,11,.025],[11,8,-.018],[7,5,.015]]],
     ['.accounting-start','.accounting-start-orbit','start',[[16,11,.025],[11,8,-.018],[7,5,.015]]],
     ['.overview-hero','.overview-orbit','overview',[[14,10,0],[10,7,0],[6,4,0]]],
+    ['.overview-combine','.overview-combine-orbit','overview',[[11,8,0],[7,5,0]],true],
+    ['.overview-contact','.overview-contact-orbit','overview',[[14,10,0],[9,7,0]],true],
     ['.auto-hero','.auto-hero-orbits i','auto',[[17,17,0],[11,11,0],[7,7,0]]],
     ['.auto-why','.auto-why-orbits i','auto',[[17,17,0],[11,11,0],[7,7,0]]],
     ['.industry-card-wide','.industry-card-wide','wide',[[13,10,.012]]],
-    ['.fees-hero','.fees-orbit','fees',[[15,10,0]]]
+    ['.fees-hero','.fees-orbit','fees',[[15,10,0]],true],
+    ['.about-hero','.about-hero-orbits i','motion',[[18,13,0],[13,9,0],[8,6,0]]],
+    ['.consult-hero','.consult-hero-orbits i','motion',[[17,12,0],[12,9,0],[8,6,0]],true],
+    ['.how-hero','.how-orbits i','motion',[[16,12,0],[11,8,0],[7,5,0]],true]
   ];
   const write=(element,prefix,x,y,move)=>{
     const [horizontal,vertical,shape]=move;
     if(prefix==='overview'){
       element.style.setProperty('--ox',(x*horizontal).toFixed(1)+'px');
       element.style.setProperty('--oy',(y*vertical).toFixed(1)+'px');
-    }else if(prefix==='auto'){
+    }else if(prefix==='auto'||prefix==='motion'){
       element.style.setProperty('--mx',(x*horizontal).toFixed(1)+'px');
       element.style.setProperty('--my',(y*vertical).toFixed(1)+'px');
     }else if(prefix==='wide'){
@@ -38,7 +43,7 @@
       element.style.setProperty('--'+prefix+'-sy',(1-y*shape).toFixed(3));
     }
   };
-  for(const [areaSelector,arcSelector,prefix,moves] of settings){
+  for(const [areaSelector,arcSelector,prefix,moves,pointer] of settings){
     const area=document.querySelector(areaSelector);
     if(!area)continue;
     const arcs=[...(area.matches(arcSelector)?[area]:[]),...area.querySelectorAll(arcSelector)];
@@ -68,5 +73,19 @@
     area.addEventListener('touchmove',respond,{passive:true});
     area.addEventListener('touchend',()=>{if(frame)cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>{apply(0,0);frame=0})},{passive:true});
     area.addEventListener('touchcancel',()=>apply(0,0),{passive:true});
+    if(pointer){
+      area.addEventListener('pointermove',event=>{
+        if(event.pointerType==='touch')return;
+        const rect=area.getBoundingClientRect();
+        const x=clamp(((event.clientX-rect.left)/rect.width-.5)*2);
+        const y=clamp(((event.clientY-rect.top)/rect.height-.5)*2);
+        if(frame)cancelAnimationFrame(frame);
+        frame=requestAnimationFrame(()=>{apply(x,y);frame=0});
+      },{passive:true});
+      area.addEventListener('pointerleave',()=>{
+        if(frame)cancelAnimationFrame(frame);
+        frame=requestAnimationFrame(()=>{apply(0,0);frame=0});
+      });
+    }
   }
 })();
