@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">What the client contributes</title>
+<desc id="desc">Three connected steps: explain your business, share the relevant records, and review questions or approvals.</desc>
+<defs>
+ <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8f6ef"/><stop offset="1" stop-color="#f8fbf8"/></linearGradient>
+ <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183c4d"/><stop offset="1" stop-color="#117c76"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="13" stdDeviation="18" flood-color="#113b39" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1200" height="600" rx="28" fill="url(#background)"/>
+<circle cx="1110" cy="105" r="220" fill="none" stroke="#9ad9c7" stroke-width="2" opacity=".5"/>
+<circle cx="1110" cy="105" r="160" fill="none" stroke="#9ad9c7" stroke-width="2" opacity=".35"/>
+<path d="M93 298H1105" fill="none" stroke="#9bcfbd" stroke-width="5" stroke-dasharray="10 16"/>
+<g filter="url(#shadow)">
+ <rect x="55" y="95" width="325" height="410" rx="22" fill="#fff"/>
+ <rect x="437" y="95" width="325" height="410" rx="22" fill="#fff"/>
+ <rect x="819" y="95" width="325" height="410" rx="22" fill="#fff"/>
+</g>
+<g fill="url(#top)"><rect x="55" y="95" width="325" height="14" rx="7"/><rect x="437" y="95" width="325" height="14" rx="7"/><rect x="819" y="95" width="325" height="14" rx="7"/></g>
+<g fill="#e6f5ed"><circle cx="218" cy="240" r="80"/><circle cx="600" cy="240" r="80"/><circle cx="982" cy="240" r="80"/></g>
+<g fill="none" stroke="#138b82" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M177 207h81a17 17 0 0 1 17 17v37a17 17 0 0 1-17 17h-43l-24 18v-18h-14a17 17 0 0 1-17-17v-37a17 17 0 0 1 17-17Z"/><path d="M181 231h72M181 250h50"/>
+ <path d="M550 214h34l15 15h51a17 17 0 0 1 17 17v37a17 17 0 0 1-17 17H550a17 17 0 0 1-17-17v-52a17 17 0 0 1 17-17Z"/><path d="M558 268h84"/>
+ <path d="M944 198h65l18 18v77a15 15 0 0 1-15 15h-68a15 15 0 0 1-15-15v-80a15 15 0 0 1 15-15Z"/><path d="M1009 198v24h18M951 263l16 16 32-36"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <text x="218" y="379" fill="#18394b" font-size="40" font-weight="700">Explain</text><text x="218" y="423" fill="#536e77" font-size="31">your business</text>
+ <text x="600" y="379" fill="#18394b" font-size="40" font-weight="700">Share</text><text x="600" y="423" fill="#536e77" font-size="31">your records</text>
+ <text x="982" y="379" fill="#18394b" font-size="40" font-weight="700">Review</text><text x="982" y="423" fill="#536e77" font-size="31">and respond</text>
+</g>
+</svg>

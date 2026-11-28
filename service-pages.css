@@ -1,0 +1,13 @@
+
+.service-page-hero{min-height:68vh;padding:85px 0 110px;background:linear-gradient(125deg,#f2f9f7,#fff 65%,#eaf4f1)}
+.service-page-hero .wrap{max-width:980px}
+.service-breadcrumb{display:inline-block;color:#138a81;font-size:13px;font-weight:800;margin-bottom:54px}
+.service-breadcrumb:hover{text-decoration:underline}
+.service-page-hero .eyebrow{margin-bottom:18px}
+.service-page-hero h1{font-size:clamp(43px,5vw,70px);line-height:1.1;letter-spacing:-.055em;max-width:800px;margin:0 0 24px}
+.service-page-lede{color:#506473;font-size:20px;line-height:1.6;max-width:760px}
+.service-page-status{max-width:700px;border-left:3px solid var(--teal);padding:18px 23px;background:#fff;box-shadow:0 12px 32px #10243c0b;margin:35px 0}
+.service-page-status strong{color:var(--navy);font:800 17px Manrope,Arial,sans-serif}
+.service-page-status p{color:#61727e;line-height:1.65;font-size:14px;margin:8px 0 0}
+.service-page-actions{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+@media(max-width:700px){.service-page-hero{padding:55px 0 75px}.service-breadcrumb{margin-bottom:40px}.service-page-lede{font-size:17px}}

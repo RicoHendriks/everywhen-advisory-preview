@@ -1,0 +1,6 @@
+/* Trades keeps the shared industry-page system while giving the construction imagery a balanced crop. */
+.trades-page .auto-hero h1{font-size:clamp(41px,4.5vw,61px)}
+.trades-page .auto-hero-media img{object-position:58% center}
+.trades-page .auto-example-card img{object-fit:cover;object-position:center;height:205px;background:#e8f5ee}
+.trades-page .auto-question-grid h3{min-height:72px}
+@media(max-width:700px){.trades-page .auto-hero h1{font-size:clamp(35px,8.7vw,47px)}.trades-page .auto-hero-media img{object-position:62% center}.trades-page .auto-example-card img{height:170px}.trades-page .auto-question-grid h3{min-height:0}}

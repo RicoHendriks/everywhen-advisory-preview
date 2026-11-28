@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Everywhen icon</title>
+  <desc id="desc">Rounded open e in deep navy with a teal dot on a white circular background.</desc>
+  <circle cx="256" cy="256" r="248" fill="#fff" stroke="#DCE8E4" stroke-width="6"/>
+  <g transform="translate(31 31) scale(.88)">
+    <path d="M414 266H98c7 96 75 157 164 157 59 0 105-22 142-55" fill="none" stroke="#152641" stroke-width="57" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M98 266c0-109 69-181 164-181 96 0 159 70 159 162v19" fill="none" stroke="#152641" stroke-width="57" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="414" cy="107" r="31" fill="#1AB8AD"/>
+  </g>
+</svg>

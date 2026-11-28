@@ -1,0 +1,15 @@
+.advisory-page .accounting-hero h1{max-width:760px}
+.advisory-page .accounting-fit-visual{background:#e8f3ef}
+.advisory-page .accounting-included-list li{padding-top:13px;padding-bottom:13px}
+.advisory-page .accounting-included-price strong{font-size:clamp(25px,2.4vw,34px);letter-spacing:-.04em}
+.advisory-page .accounting-example-intro p:not(.eyebrow){max-width:440px}
+.advisory-page .accounting-example-label{background:#fff}
+.bookkeeping-output{background:#e7f4ed;border-top:1px solid #d3e9dc;border-bottom:1px solid #d3e9dc}
+.bookkeeping-output-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.bookkeeping-output-grid>div{padding:26px 24px 26px 0}
+.bookkeeping-output-grid>div+div{border-left:1px solid #cbe2d5;padding-left:24px}
+.bookkeeping-output-grid span{display:block;color:#148b83;font-size:10px;font-weight:800;letter-spacing:.13em;margin-bottom:7px}
+.bookkeeping-output-grid strong{color:#10243c;font:800 15px/1.35 Manrope,Arial,sans-serif}
+.bookkeeping-scope-link{margin:28px 0 0;padding:18px 22px;background:#e5f3eb;border-radius:6px;color:#48666a;font-size:14px}
+.bookkeeping-scope-link a{color:#087f77;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.bookkeeping-output-grid{grid-template-columns:1fr}.bookkeeping-output-grid>div,.bookkeeping-output-grid>div+div{padding:17px 0;border-left:0;border-top:1px solid #cbe2d5}.bookkeeping-output-grid>div:first-child{border-top:0}}

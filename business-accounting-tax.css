@@ -1,0 +1,350 @@
+.accounting-page{overflow:hidden}.accounting-page h1,.accounting-page h2,.accounting-page h3{letter-spacing:-.045em}.accounting-page h2{font-size:clamp(34px,3.7vw,50px);line-height:1.15}.accounting-page h2 em,.accounting-page h1 em{font-style:normal;color:#188f8a}.accounting-page p{line-height:1.7}.accounting-page a:focus-visible,.accounting-page summary:focus-visible{outline:3px solid #15998e;outline-offset:4px}.accounting-hero{background:linear-gradient(115deg,#f2f9f6,#f8faf8 55%,#e9f3ef)}.accounting-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:7%;align-items:center;min-height:620px}.accounting-hero-copy{padding:65px 0}.accounting-hero .service-breadcrumb{display:inline-block;margin-bottom:34px;color:#087f77;font-size:12px;font-weight:800}.accounting-hero .eyebrow{margin-bottom:19px}.accounting-hero h1{font-size:clamp(43px,4.9vw,68px);line-height:1.09;max-width:720px;margin-bottom:25px}.accounting-lede{max-width:590px;color:#4d6471;font-size:18px}.accounting-hero-actions{display:flex;gap:25px;align-items:center;flex-wrap:wrap;margin-top:30px}.accounting-hero-note{margin:28px 0 0;color:#648078;font-size:12px;font-weight:700}.accounting-hero-media{position:relative;align-self:end;height:530px;max-width:490px;margin:0 auto}.accounting-hero-media>img{width:100%;height:100%;object-fit:cover;border-radius:230px 230px 8px 8px;box-shadow:0 28px 55px #11384825}.accounting-photo-caption{position:absolute;bottom:24px;left:-32px;display:grid;gap:4px;background:#fff;padding:18px 22px;box-shadow:0 15px 35px #10243c24;border-radius:6px}.accounting-photo-caption strong{color:var(--navy);font-size:14px}.accounting-photo-caption span{color:#5c7179;font-size:12px}.accounting-proof{background:#e8f5ef;border-top:1px solid #d1e9dd;border-bottom:1px solid #d1e9dd}.accounting-proof-grid{display:grid;grid-template-columns:repeat(3,1fr)}.accounting-proof-grid>div{padding:26px 26px 26px 0}.accounting-proof-grid>div+div{border-left:1px solid #cce3d8;padding-left:26px}.accounting-proof span,.accounting-price-label,.accounting-start-card>span{display:block;color:#148b83;font-size:10px;font-weight:800;letter-spacing:.14em;margin-bottom:8px}.accounting-proof strong{font:800 15px/1.35 Manrope,Arial,sans-serif;color:var(--navy)}.accounting-section{padding:96px 0}.accounting-split{display:grid;grid-template-columns:.85fr 1.15fr;gap:9%}.accounting-split h2{max-width:465px}.accounting-body p,.accounting-paul p,.accounting-investment p{color:#526c78;font-size:16px}.accounting-body p+p,.accounting-paul p+p,.accounting-investment p+p{margin-top:16px}.accounting-inline-link{display:inline-block;color:#087f77;font-size:13px;font-weight:800;margin-top:13px}.accounting-inline-link span{margin-left:7px}.accounting-work{background:#f5faf7}.accounting-section-head{max-width:750px;margin-bottom:36px}.accounting-section-head>p:last-child{font-size:16px;color:#526c78}.accounting-work-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.accounting-work-grid article{background:#fff;border:1px solid #dbe9e3;border-radius:7px;padding:28px 25px;min-height:250px}.accounting-work-grid article>span,.accounting-process-grid>div>span{color:#158f87;font-size:11px;font-weight:800;letter-spacing:.14em}.accounting-work-grid h3,.accounting-process-grid h3{font-size:19px;line-height:1.3;margin:27px 0 10px}.accounting-work-grid p,.accounting-process-grid p{font-size:14px;color:#5a707b;margin:0}.accounting-partnership{background:#fff}.accounting-subcopy{max-width:400px;color:#617987}.accounting-number-list{list-style:none;margin:0;padding:0}.accounting-number-list li{border-top:1px solid #dce9e3;padding:20px 0}.accounting-number-list li:first-child{border-top:0;padding-top:4px}.accounting-number-list strong{display:block;color:var(--navy);font-size:17px;margin-bottom:7px}.accounting-number-list span{display:block;color:#5c727b;font-size:14px;line-height:1.65}.accounting-small{font-size:13px;color:#617987;border-top:1px solid #dce9e3;padding-top:18px}.accounting-paul{background:#eaf4f0}.accounting-paul-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.accounting-paul-media img{display:block;width:100%;aspect-ratio:1.2;object-fit:cover;border-radius:9px 100px 9px 9px}.accounting-paul-media small{display:block;margin-top:10px;color:#6c8187;font-size:11px}.accounting-investment{background:#fff}.accounting-investment-grid{display:grid;grid-template-columns:1fr .8fr;gap:10%;align-items:center}.accounting-price-card{background:#f0f9f4;border:1px solid #d2e9dc;padding:36px;border-radius:8px;box-shadow:0 18px 36px #0d3f2b10}.accounting-price{font:800 clamp(36px,3.5vw,48px)/1.2 Manrope,Arial,sans-serif;color:var(--navy);letter-spacing:-.06em;margin:0}.accounting-price small{font:700 14px DM Sans,Arial,sans-serif;letter-spacing:0}.accounting-price-context{color:#567077;font-size:13px}.accounting-price-divider{border-top:1px solid #cce2d8;margin:24px 0}.accounting-price-card>strong{font-size:14px;color:var(--navy)}.accounting-price-card ul{padding-left:20px;margin:14px 0 27px;color:#4d6671;font-size:14px;line-height:1.8}.accounting-price-card .btn{width:100%}.accounting-price-footnote{font-size:13px;color:#62747b;margin:25px 0 0;max-width:850px}.accounting-process{background:#f7faf8}.accounting-process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.accounting-process-grid>div{border-top:2px solid #9ed6c4;padding:26px 20px 10px 0}.accounting-process-grid h3{margin-top:16px}.accounting-switch{font-size:14px;color:#496471;margin:29px 0 0;padding:19px 22px;background:#e7f3ed;border-radius:6px}.accounting-faq-list details{border-top:1px solid #d7e5df;padding:19px 0}.accounting-faq-list details:last-child{border-bottom:1px solid #d7e5df}.accounting-faq-list summary{cursor:pointer;color:var(--navy);font:800 16px/1.45 Manrope,Arial,sans-serif;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px}.accounting-faq-list summary::-webkit-details-marker{display:none}.accounting-faq-list summary::after{content:'+';font-size:24px;color:#168f87;flex:none}.accounting-faq-list details[open] summary::after{content:'−'}.accounting-faq-list details p{margin:12px 36px 0 0;color:#5b7079;font-size:14px}.accounting-start{background:#10243c;color:#fff;padding:85px 0}.accounting-start-grid{display:grid;grid-template-columns:1fr .9fr;gap:10%;align-items:center}.accounting-start h2{color:#fff}.accounting-start h2 em{color:#6fd7c9}.accounting-start p{color:#c6d7d9}.accounting-contact-options{display:flex;gap:23px;flex-wrap:wrap;margin-top:28px}.accounting-contact-options a{color:#8ee1d2;font-size:13px;font-weight:800}.accounting-contact-options strong{color:#fff}.accounting-start-card{background:#fff;border-radius:8px;padding:34px;color:var(--navy)}.accounting-start-card h3{font-size:25px;line-height:1.25}.accounting-start-card p{color:#5b7079;font-size:14px}.accounting-start-card .btn{margin:8px 0 12px}.accounting-start-card small{display:block;color:#71838a;font-size:11px;line-height:1.5}
+@media(max-width:1000px){.accounting-hero-grid{gap:4%}.accounting-hero-media{height:475px}.accounting-work-grid{grid-template-columns:repeat(2,1fr)}.accounting-work-grid article{min-height:220px}.accounting-split,.accounting-paul-grid,.accounting-investment-grid,.accounting-start-grid{gap:5%}}
+@media(max-width:700px){.accounting-hero-grid,.accounting-split,.accounting-paul-grid,.accounting-investment-grid,.accounting-start-grid,.accounting-process-grid{grid-template-columns:1fr}.accounting-hero-grid{min-height:0}.accounting-hero-copy{padding:40px 0 25px}.accounting-hero .service-breadcrumb{margin-bottom:31px}.accounting-hero h1{font-size:clamp(39px,9.5vw,53px)}.accounting-lede{font-size:16px}.accounting-hero-media{height:330px;width:min(82%,370px);margin:0 auto}.accounting-photo-caption{left:-25px;bottom:18px;padding:13px 15px}.accounting-proof-grid{grid-template-columns:1fr}.accounting-proof-grid>div,.accounting-proof-grid>div+div{border-left:0;border-top:1px solid #cce3d8;padding:17px 0}.accounting-proof-grid>div:first-child{border-top:0}.accounting-section{padding:67px 0}.accounting-split{gap:19px}.accounting-section-head{margin-bottom:25px}.accounting-work-grid{grid-template-columns:1fr;gap:11px}.accounting-work-grid article{min-height:0;padding:22px}.accounting-work-grid h3{margin:15px 0 7px}.accounting-paul-media{order:2;margin-top:20px}.accounting-paul-media img{aspect-ratio:1.45}.accounting-price-card{padding:26px;margin-top:24px}.accounting-process-grid{gap:8px}.accounting-process-grid>div{padding:20px 0 15px}.accounting-faq-list{margin-top:8px}.accounting-start{padding:67px 0}.accounting-start-card{margin-top:20px;padding:25px}.accounting-hero-actions{gap:12px}.accounting-hero-actions .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.accounting-page *{scroll-behavior:auto}}
+/* Editorial image beneath the section heading; right-hand copy remains intact. */
+.accounting-fit-visual{position:relative;overflow:hidden;margin:29px 0 0;border-radius:8px 65px 8px 8px;background:#e5eee8;box-shadow:0 16px 35px #10243c12}
+.accounting-fit-visual img{display:block;width:100%;height:285px;object-fit:cover;object-position:center 57%}
+.accounting-fit-visual figcaption{position:absolute;right:12px;bottom:12px;padding:6px 9px;background:#ffffffdf;border-radius:3px;color:#52666e;font-size:10px;font-weight:700;letter-spacing:.02em}
+@media(max-width:700px){.accounting-fit-visual{margin:20px 0 7px;border-radius:7px 50px 7px 7px}.accounting-fit-visual img{height:auto;aspect-ratio:1.6;object-fit:cover}}
+/* Compact image-led introduction with legible heading overlay. */
+.accounting-fit{padding:72px 0}
+.accounting-fit-intro{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;min-height:420px;overflow:hidden;padding:34px 36px;border-radius:8px 76px 8px 8px;background:#183346}
+.accounting-fit-intro::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(115deg,#0d2538ed 0%,#0d2538c8 42%,#0d253845 75%,transparent 100%);pointer-events:none}
+.accounting-fit-intro .eyebrow{color:#9ce7d6;margin:0 0 18px}
+.accounting-fit-intro h2{color:#fff;max-width:410px;margin:0;font-size:clamp(33px,3.3vw,46px);line-height:1.15;text-wrap:balance}
+.accounting-fit-visual{position:absolute;z-index:-2;inset:0;width:100%;height:100%;margin:0;border-radius:0;box-shadow:none}
+.accounting-fit-visual img{width:100%;height:100%;object-fit:cover;object-position:54% 52%}
+.accounting-fit-visual figcaption{z-index:1;right:12px;bottom:12px}
+.accounting-fit .accounting-body{align-self:center}
+@media(max-width:700px){.accounting-fit{padding:55px 0}.accounting-fit-intro{min-height:330px;padding:26px 27px;border-radius:7px 55px 7px 7px}.accounting-fit-intro h2{font-size:clamp(32px,8vw,42px);max-width:340px}.accounting-fit-visual{margin:0}.accounting-fit-visual img{height:100%;aspect-ratio:auto;object-position:58% 62%}.accounting-fit .accounting-body{margin-top:9px}}
+.accounting-fit-intro::after{z-index:1}
+.accounting-fit-visual{z-index:0}
+.accounting-fit-intro .eyebrow,.accounting-fit-intro h2{position:relative;z-index:2}
+.accounting-fit-visual figcaption{z-index:2}
+/* Tighter section rhythm after review. */
+.accounting-fit{padding:48px 0}
+.accounting-fit-intro{min-height:330px;padding:27px 30px}
+.accounting-fit-intro h2{font-size:clamp(32px,3vw,42px)}
+.accounting-fit .accounting-body p{margin-bottom:11px}
+.accounting-fit .accounting-body p+p{margin-top:0}
+.accounting-fit .accounting-inline-link{margin-top:5px}
+@media(max-width:700px){.accounting-fit{padding:42px 0}.accounting-fit-intro{min-height:275px;padding:24px 25px}.accounting-fit-intro h2{font-size:clamp(30px,7.5vw,39px)}.accounting-fit .accounting-body{margin-top:15px}}
+.accounting-included-lede{color:#435d69;font-size:15px;margin:0 0 13px}
+.accounting-included-list{list-style:none;margin:0;padding:0}
+.accounting-included-list li{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:10px 0;border-top:1px solid #dbe8e2}
+.accounting-included-list strong{color:var(--navy);font-size:13px;line-height:1.4}
+.accounting-included-list span{color:#58707b;font-size:13px;line-height:1.45}
+.accounting-included .accounting-inline-link{margin-top:12px}
+@media(max-width:700px){.accounting-included-list li{grid-template-columns:1fr;gap:3px;padding:10px 0}.accounting-included-lede{font-size:14px}.accounting-included-list span{font-size:13px}}
+/* Bring the breadcrumb and hero content closer to the header. */
+.accounting-hero-grid{min-height:0;align-items:stretch}
+.accounting-hero-copy{padding:32px 0 48px}
+.accounting-hero .service-breadcrumb{margin-bottom:26px}
+.accounting-hero-media{height:500px}
+@media(max-width:700px){.accounting-hero-copy{padding:22px 0 25px}.accounting-hero .service-breadcrumb{margin-bottom:23px}.accounting-hero-media{height:330px}}
+/* The opening section fills the available viewport beneath the site chrome. */
+.accounting-hero{display:flex;min-height:calc(100vh - var(--accounting-chrome-height, 122px))}
+@supports(height:100svh){.accounting-hero{min-height:calc(100svh - var(--accounting-chrome-height, 122px))}}
+.accounting-hero>.wrap{display:grid;align-items:stretch}
+.accounting-hero-grid{min-height:inherit}
+.accounting-hero>.wrap{margin-top:0;margin-bottom:0}
+/* Keep the three proof points inside the opening viewport section. */
+.accounting-hero{flex-direction:column}
+.accounting-hero-grid{flex:1}
+.accounting-hero .accounting-proof{flex:none;width:100%;border-bottom:0}
+/* Align the hero copy and first proof point on one inset guide. */
+@media(min-width:701px){.accounting-hero-copy{padding-left:clamp(28px,3.4vw,50px)}.accounting-proof-grid>div:first-child{padding-left:clamp(28px,3.4vw,50px)}}
+@media(max-width:700px){.accounting-hero-copy{padding-left:0}.accounting-proof-grid>div:first-child{padding-left:0}}
+/* The inner grid must share the viewport with the three proof points. */
+.accounting-hero-grid{min-height:0;flex:1 1 auto}
+.accounting-hero-media{height:clamp(300px,calc(100svh - var(--accounting-chrome-height,122px) - 92px),500px)}
+@media(min-width:701px) and (max-height:750px){
+  .accounting-hero-copy{padding-top:20px;padding-bottom:22px}
+  .accounting-hero .service-breadcrumb{margin-bottom:14px}
+  .accounting-hero .eyebrow{margin-bottom:10px}
+  .accounting-hero h1{font-size:clamp(38px,4.2vw,56px);margin-bottom:15px}
+  .accounting-lede{font-size:15px;line-height:1.5}
+  .accounting-hero-actions{margin-top:17px}
+  .accounting-hero-note{margin-top:14px}
+  .accounting-proof-grid>div{padding-top:17px;padding-bottom:17px}
+}
+@media(max-width:700px){
+  .accounting-hero-media{display:none}
+  .accounting-hero-copy{padding-top:17px;padding-bottom:15px}
+  .accounting-hero .service-breadcrumb{margin-bottom:15px}
+  .accounting-hero .eyebrow{margin-bottom:11px}
+  .accounting-hero h1{font-size:clamp(31px,7.8vw,39px);line-height:1.08;margin-bottom:13px}
+  .accounting-lede{font-size:14px;line-height:1.5;margin-bottom:0}
+  .accounting-hero-actions{margin-top:16px}
+  .accounting-hero-actions .text-link,.accounting-hero-note{display:none}
+  .accounting-hero-actions .btn{padding:14px 17px;font-size:12px}
+  .accounting-proof-grid>div,.accounting-proof-grid>div+div{padding-top:11px;padding-bottom:11px}
+  .accounting-proof span{font-size:9px;margin-bottom:3px}
+  .accounting-proof strong{font-size:12px}
+}
+@media(max-width:700px) and (max-height:620px){
+  .accounting-hero-copy{padding-top:9px;padding-bottom:9px}
+  .accounting-hero .service-breadcrumb{margin-bottom:8px}
+  .accounting-hero .eyebrow{margin-bottom:7px}
+  .accounting-hero h1{font-size:clamp(28px,7vw,34px);margin-bottom:8px}
+  .accounting-lede{font-size:13px;line-height:1.4}
+  .accounting-hero-actions{margin-top:10px}
+  .accounting-hero-actions .btn{padding:11px 14px}
+  .accounting-proof-grid>div,.accounting-proof-grid>div+div{padding-top:8px;padding-bottom:8px}
+}
+@media(max-width:700px){.accounting-lede-extra{display:none}}
+/* Homepage-inspired arcs respond gently to the pointer without moving content. */
+.accounting-hero{position:relative;overflow:hidden}
+.accounting-hero-orbits{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.accounting-orbit{position:absolute;display:block;border:1px solid #55c9b982;border-radius:50%;width:620px;height:620px;right:-126px;top:8%;transform:translate3d(var(--arc-x,0px),var(--arc-y,0px),0) scale(var(--arc-sx,1),var(--arc-sy,1));transition:transform .8s cubic-bezier(.18,.7,.2,1)}
+.accounting-orbit i{display:block;inset:0;position:absolute;border:1px solid #7bdbcb3b;border-radius:50%;animation:accounting-orbit-breathe 16s ease-in-out infinite alternate}
+.accounting-orbit-b{width:470px;height:470px;right:-56px;top:21%;border-color:#4fbdae91}
+.accounting-orbit-b i{animation-duration:20s;animation-direction:alternate-reverse}
+.accounting-orbit-c{width:320px;height:320px;right:19px;top:34%;border-color:#7edccc68}
+.accounting-orbit-c i{animation-duration:18s}
+@keyframes accounting-orbit-breathe{0%{border-radius:50%}50%{border-radius:48% 52% 49% 51% / 52% 48% 51% 49%}100%{border-radius:51% 49% 52% 48% / 49% 51% 48% 52%}}
+.accounting-hero-grid,.accounting-hero .accounting-proof{position:relative;z-index:1}
+@media(max-width:700px){.accounting-orbit{width:390px;height:390px;right:-180px;top:7%;opacity:.34}.accounting-orbit-b{width:290px;height:290px;right:-120px;top:19%}.accounting-orbit-c{width:180px;height:180px;right:-65px;top:31%}}
+@media(prefers-reduced-motion:reduce){.accounting-orbit,.accounting-orbit i{animation:none;transition:none;transform:none}}
+/* Matching tactile arcs in the image of section two, kept above the dashboard labels. */
+.accounting-fit-orbits{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.accounting-fit-orbit{position:absolute;display:block;width:260px;height:260px;right:-73px;top:-104px;border:1px solid #a6eee1a6;border-radius:50%;transform:translate3d(var(--fit-x,0px),var(--fit-y,0px),0) scale(var(--fit-sx,1),var(--fit-sy,1));transition:transform .85s cubic-bezier(.18,.7,.2,1);animation:accounting-orbit-breathe 17s ease-in-out infinite alternate}
+.accounting-fit-orbit-b{width:186px;height:186px;right:-36px;top:-67px;border-color:#8ee2d390;animation-duration:21s;animation-direction:alternate-reverse}
+@media(max-width:700px){.accounting-fit-orbit{width:215px;height:215px;right:-83px;top:-91px;opacity:.68}.accounting-fit-orbit-b{width:150px;height:150px;right:-51px;top:-59px}}
+@media(prefers-reduced-motion:reduce){.accounting-fit-orbit{animation:none;transition:none;transform:none}}
+.accounting-included-price{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:14px;padding:16px 19px;background:#eaf6f0;border:1px solid #cfe8db;border-radius:6px;scroll-margin-top:110px}
+.accounting-included-price span{display:block;color:#16877f;font-size:9px;font-weight:800;letter-spacing:.12em;margin-bottom:4px}
+.accounting-included-price strong{display:block;color:var(--navy);font:800 25px/1.2 Manrope,Arial,sans-serif;letter-spacing:-.045em;white-space:nowrap}
+.accounting-included-price small{font:700 11px DM Sans,Arial,sans-serif;letter-spacing:0}
+.accounting-included-price p{max-width:220px;margin:0;color:#516b73;font-size:12px;line-height:1.45}
+@media(max-width:900px){.accounting-included-price{display:block}.accounting-included-price p{max-width:none;margin-top:8px}}
+#fit{scroll-margin-top:88px}
+@media(max-width:700px){#fit{scroll-margin-top:72px}}
+/* Keep the Paul section concise while preserving a clear visual anchor. */
+.accounting-paul{padding:70px 0}
+.accounting-paul-media img{height:310px;aspect-ratio:auto;object-fit:cover;object-position:center 48%;border-radius:8px 70px 8px 8px}
+@media(max-width:700px){.accounting-paul{padding:55px 0}.accounting-paul-media{margin-top:14px}.accounting-paul-media img{height:205px;aspect-ratio:auto;border-radius:7px 50px 7px 7px}}
+.accounting-hero .accounting-proof{display:block;color:inherit;cursor:pointer;transition:background-color .2s ease}
+.accounting-hero .accounting-proof:hover{background:#dbf0e5}
+.accounting-hero .accounting-proof:focus-visible,.accounting-photo-caption:focus-visible{outline:3px solid #15998e;outline-offset:-3px}
+.accounting-photo-caption{cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+.accounting-photo-caption:hover{transform:translateY(-3px);box-shadow:0 18px 38px #10243c32}
+.accounting-photo-caption b{color:#087f77;font-size:15px;margin-left:3px}
+#process,#start,#scope{scroll-margin-top:88px}
+@media(max-width:700px){#process,#start,#scope{scroll-margin-top:72px}}
+@media(prefers-reduced-motion:reduce){.accounting-hero .accounting-proof,.accounting-photo-caption{transition:none}}
+/* Animated line icons make each scope factor easier to scan. */
+.accounting-work-grid article{min-height:248px;padding:24px 22px}
+.scope-card-top{display:flex;align-items:flex-start;justify-content:space-between;min-height:58px}
+.scope-card-top>span{color:#158f87;font-size:11px;font-weight:800;letter-spacing:.14em}
+.scope-icon{width:54px;height:54px;flex:none;color:#148e86;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;background:#e8f6ef;border-radius:12px;padding:8px;overflow:visible}
+.accounting-work-grid h3{margin:16px 0 9px}
+.scope-icon-entities .scope-icon-moving{animation:scope-float 5.8s ease-in-out infinite alternate}
+.scope-icon-books .scope-row-a{animation:scope-line 5.4s ease-in-out infinite}
+.scope-icon-books .scope-row-b{animation:scope-line 5.4s ease-in-out 1s infinite}
+.scope-icon-catchup .scope-icon-moving{transform-origin:32px 41px;animation:scope-turn 6.2s ease-in-out infinite alternate}
+.scope-icon-planning .scope-icon-moving{animation:scope-point 5.7s ease-in-out infinite}
+@keyframes scope-float{from{transform:translateY(1px)}to{transform:translateY(-3px)}}
+@keyframes scope-line{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes scope-turn{from{transform:rotate(-4deg)}to{transform:rotate(6deg)}}
+@keyframes scope-point{0%,100%{opacity:.55;transform:translateY(1px)}50%{opacity:1;transform:translateY(-2px)}}
+@media(max-width:700px){.accounting-work-grid article{min-height:0;padding:19px 20px}.scope-card-top{min-height:46px}.scope-icon{width:46px;height:46px;padding:7px}.accounting-work-grid h3{margin:9px 0 6px}}
+@media(prefers-reduced-motion:reduce){.scope-icon .scope-icon-moving,.scope-icon .scope-icon-row{animation:none}}
+/* Small animated scenes distinguish work outside the Essentials starting fee. */
+.accounting-work-grid article{display:flex;flex-direction:column;min-height:286px;padding:17px 17px 19px}
+.scope-scene{position:relative;display:flex;align-items:center;justify-content:center;min-height:92px;overflow:hidden;border-radius:7px;background:radial-gradient(circle at 75% 25%,#d2f0e5,#eaf7f0 62%,#f5fbf7)}
+.scope-scene::before{content:"";position:absolute;width:160px;height:160px;right:-56px;top:-89px;border:1px solid #83ceb980;border-radius:50%;animation:scope-scene-breathe 11s ease-in-out infinite alternate}
+.scope-scene::after{content:"";position:absolute;width:110px;height:110px;right:-30px;top:-58px;border:1px solid #83ceb95c;border-radius:50%;animation:scope-scene-breathe 14s ease-in-out infinite alternate-reverse}
+.scope-scene-num{position:absolute;left:13px;top:11px;color:#167f79;font-size:10px;font-weight:800;letter-spacing:.14em}
+.scope-scene-add{position:absolute;right:17px;bottom:12px;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#137f78;color:#fff;font:800 18px/1 Manrope,Arial,sans-serif;animation:scope-plus 5.5s ease-in-out infinite}
+.scope-scene .scope-icon{position:relative;z-index:1;width:68px;height:68px;padding:10px;border:0;background:#ffffffb8;box-shadow:0 5px 16px #175d4e18}
+.accounting-work-grid h3{margin:15px 3px 8px;font-size:18px}
+.accounting-work-grid article>p{margin:0 3px 13px}
+.scope-icon-entities .scope-icon-moving{animation:scope-entity-slide 5.8s ease-in-out infinite alternate}
+.scope-icon-catchup .scope-icon-moving{animation:scope-turn 3.8s ease-in-out infinite alternate}
+.scope-icon-planning .scope-icon-moving{animation:scope-point 3.6s ease-in-out infinite}
+@keyframes scope-entity-slide{from{transform:translate(-5px,4px);opacity:.66}to{transform:translate(1px,-3px);opacity:1}}
+@keyframes scope-scene-breathe{from{transform:translateY(4px) scale(.98)}to{transform:translateY(-5px) scale(1.03)}}
+@keyframes scope-plus{0%,100%{transform:translateY(2px);box-shadow:0 0 0 0 #1ba99f22}50%{transform:translateY(-2px);box-shadow:0 0 0 5px #1ba99f12}}
+@media(max-width:700px){.accounting-work-grid article{min-height:0;padding:15px 16px 17px}.scope-scene{min-height:78px}.scope-scene .scope-icon{width:58px;height:58px;padding:9px}.accounting-work-grid h3{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.scope-scene::before,.scope-scene::after,.scope-scene-add{animation:none}}
+
+.accounting-work-grid article{min-height:252px}
+.accounting-work-grid article>p{margin-bottom:0}
+.accounting-partnership{padding:67px 0}
+.accounting-partnership-visual{margin:22px 0 0;overflow:hidden;border-radius:8px;background:#e8f6ef}
+.accounting-partnership-visual img{display:block;width:100%;height:185px;object-fit:cover;object-position:center}
+@media(max-width:700px){.accounting-partnership{padding:55px 0}.accounting-partnership-visual{margin:18px 0 6px}.accounting-partnership-visual img{height:auto;aspect-ratio:2/1;object-fit:cover}}
+/* Match the homepage's content guides and hero column rhythm. */
+@media(min-width:701px){
+  .accounting-hero-copy{padding-left:0}
+  .accounting-proof-grid>div:first-child{padding-left:0}
+  .accounting-hero h1{max-width:700px}
+  .accounting-lede{max-width:550px}
+}
+@media(min-width:951px){
+  .accounting-hero-grid{grid-template-columns:1.07fr .93fr;gap:55px}
+  .accounting-split{grid-template-columns:.9fr 1.1fr;gap:70px}
+  .accounting-paul-grid{gap:88px}
+  .accounting-start-grid{grid-template-columns:1fr 1fr;gap:80px}
+}
+@media(min-width:701px) and (max-width:950px){
+  .accounting-hero-grid{grid-template-columns:1.07fr .93fr;gap:20px}
+  .accounting-split,.accounting-paul-grid,.accounting-start-grid{gap:45px}
+  .accounting-start-grid{grid-template-columns:1fr 1fr}
+}
+/* The hero uses the same centred 1220px wrapper as the homepage. */
+.accounting-hero-grid{width:min(1220px,calc(100% - 64px));margin-left:auto;margin-right:auto}
+.accounting-hero-orbits{right:max(0px,calc((100vw - 1220px)/2))}
+@media(max-width:700px){.accounting-hero-grid{width:min(calc(100% - 36px),550px)}.accounting-hero-orbits{right:0}}
+
+/* Credibility points and clear next steps in the Paul section. */
+.accounting-paul-copy>p:not(.eyebrow){max-width:550px}
+.accounting-paul-points{list-style:none;padding:0;margin:22px 0 25px}
+.accounting-paul-points li{position:relative;padding:12px 0 12px 32px;border-top:1px solid #cee2d9}
+.accounting-paul-points li::before{content:'✓';position:absolute;left:0;top:13px;color:#148f86;font-weight:800}
+.accounting-paul-points strong{display:block;color:#10243c;font:800 15px/1.4 Manrope,Arial,sans-serif}
+.accounting-paul-points span{display:block;margin-top:4px;color:#526c78;font-size:14px;line-height:1.55}
+.accounting-paul-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.accounting-paul-actions .accounting-inline-link{margin-top:0}
+.accounting-paul-media img{object-position:center 35%}
+@media(max-width:700px){.accounting-paul-actions .btn{width:100%;text-align:center}.accounting-paul-media img{object-position:center 32%}}
+/* Make each separately scoped task visibly animate, including on touch screens. */
+.scope-icon-books .scope-row-a{animation:scope-ledger-entry 3.2s ease-in-out infinite}
+.scope-icon-books .scope-row-b{animation:scope-ledger-entry 3.2s ease-in-out .7s infinite}
+.scope-icon-catchup .scope-icon-moving{transform-box:view-box;transform-origin:32px 41px;animation:scope-catchup-cycle 4.8s ease-in-out infinite}
+.scope-icon-planning .scope-icon-moving{animation:scope-decision-route 5s ease-in-out infinite}
+@keyframes scope-ledger-entry{0%,12%{opacity:0;transform:translateX(-11px)}35%,77%{opacity:1;transform:translateX(0)}92%,100%{opacity:0;transform:translateX(5px)}}
+@keyframes scope-catchup-cycle{0%,10%{transform:rotate(-65deg);opacity:.35}40%,70%{transform:rotate(45deg);opacity:1}90%,100%{transform:rotate(95deg);opacity:.35}}
+@keyframes scope-decision-route{0%,12%{transform:translate(-20px,13px);opacity:.45}35%{transform:translate(10px,-16px);opacity:1}47%{transform:translate(10px,-16px)}72%{transform:translate(10px,14px);opacity:1}85%,100%{transform:translate(-20px,13px);opacity:.45}}
+@media(prefers-reduced-motion:reduce){.scope-icon-books .scope-row-a,.scope-icon-books .scope-row-b,.scope-icon-catchup .scope-icon-moving,.scope-icon-planning .scope-icon-moving{animation:none;opacity:1;transform:none}}
+
+/* Hero-style interactive lines, kept behind the image on the left. */
+.accounting-paul{position:relative;isolation:isolate;overflow:hidden}
+.accounting-paul>.wrap{position:relative;z-index:1}
+.accounting-paul-orbits{position:absolute;inset:0 auto 0 0;width:min(54vw,760px);overflow:hidden;pointer-events:none;z-index:0}
+.accounting-paul-orbit{position:absolute;display:block;left:-210px;top:50%;width:620px;height:620px;margin-top:-310px;border:1px solid #64cbbb70;border-radius:50%;transform:translate3d(var(--paul-x,0px),var(--paul-y,0px),0) scale(var(--paul-sx,1),var(--paul-sy,1));transition:transform .85s cubic-bezier(.18,.7,.2,1)}
+.accounting-paul-orbit i{position:absolute;inset:0;border:1px solid #7bdbcb30;border-radius:50%;animation:accounting-orbit-breathe 18s ease-in-out infinite alternate}
+.accounting-paul-orbit-b{left:-135px;width:470px;height:470px;margin-top:-235px;border-color:#50bdae7a}
+.accounting-paul-orbit-b i{animation-duration:21s;animation-direction:alternate-reverse}
+.accounting-paul-orbit-c{left:-55px;width:320px;height:320px;margin-top:-160px;border-color:#7edccc72}
+.accounting-paul-orbit-c i{animation-duration:16s}
+.accounting-paul-media{position:relative;z-index:1}
+@media(max-width:700px){.accounting-paul-orbits{width:100%;height:48%;opacity:.55}.accounting-paul-orbit{left:-145px;width:420px;height:420px;margin-top:-210px}.accounting-paul-orbit-b{left:-85px;width:320px;height:320px;margin-top:-160px}.accounting-paul-orbit-c{left:-20px;width:220px;height:220px;margin-top:-110px}}
+@media(prefers-reduced-motion:reduce){.accounting-paul-orbit,.accounting-paul-orbit i{animation:none;transition:none;transform:none}}
+
+/* A clear visual path from enquiry to conversation to a written proposal. */
+.accounting-process-grid{position:relative;gap:18px;counter-reset:process}
+.accounting-process-step{position:relative;z-index:1;min-height:270px;padding:23px 24px 25px;background:#fff;border:1px solid #d8e8df;border-top:3px solid #8acdb9;border-radius:8px;box-shadow:0 10px 24px #163e3210}
+.accounting-process-step:not(:last-child)::after{content:'→';position:absolute;z-index:2;top:35px;right:-23px;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#148f86;color:#fff;font-size:17px;font-weight:800}
+.process-step-top{display:flex;align-items:center;gap:14px;min-height:60px}
+.process-step-icon{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:14px;background:#e5f5ed;color:#0f877e}
+.process-step-icon svg{display:block;width:40px;height:40px;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.process-step-number{color:#148f86;font-size:10px;font-weight:800;letter-spacing:.13em}
+.accounting-process-step h3{margin:19px 0 8px;font-size:19px}
+.accounting-process-step p{margin:0;color:#5a707b;font-size:14px;line-height:1.65}
+@media(max-width:700px){.accounting-process-grid{gap:22px}.accounting-process-step{min-height:0;padding:20px 21px 22px}.accounting-process-step:not(:last-child)::after{content:'↓';top:auto;bottom:-26px;right:auto;left:35px}.process-step-icon{width:52px;height:52px}.process-step-icon svg{width:36px;height:36px}.accounting-process-step h3{margin-top:14px}}
+
+/* Refined three-step layout: clear labels and calm, purposeful pictograms. */
+.accounting-process-grid{gap:22px}
+.accounting-process-step{min-height:270px;padding:27px 28px 29px;border:1px solid #d8e7df;border-radius:8px;background:#fff;box-shadow:none}
+.accounting-process-step:not(:last-child)::after{display:none}
+.accounting-process-step::before{content:'';display:block;width:34px;height:3px;margin:-28px 0 24px;background:#15998e;border-radius:0 0 3px 3px}
+.process-step-top{justify-content:space-between;align-items:flex-start;min-height:58px;gap:14px}
+.process-step-number{padding-top:5px;color:#137f78;font-size:11px;font-weight:800;letter-spacing:.12em}
+.process-step-icon{width:58px;height:58px;border:1px solid #d4e9de;border-radius:12px;background:#edf8f1;color:#147f78}
+.process-step-icon svg{width:38px;height:38px;stroke-width:2.2}
+.accounting-process-step h3{margin:28px 0 10px;font-size:19px;line-height:1.3}
+.accounting-process-step p{line-height:1.65}
+@media(max-width:700px){.accounting-process-grid{gap:14px}.accounting-process-step{min-height:0;padding:22px 22px 24px}.accounting-process-step::before{margin:-23px 0 20px}.accounting-process-step h3{margin:18px 0 8px}.process-step-icon{width:52px;height:52px}.process-step-icon svg{width:34px;height:34px}}
+/* Ensure card padding wins over the earlier generic process-grid rule. */
+.accounting-process-grid > .accounting-process-step{padding:30px 32px 32px;border-top:1px solid #d8e7df}
+.accounting-process-grid > .accounting-process-step::before{margin:-31px 0 26px}
+@media(max-width:700px){.accounting-process-grid > .accounting-process-step{padding:25px 25px 27px}.accounting-process-grid > .accounting-process-step::before{margin:-26px 0 22px}}
+/* A left-to-right progress cue across the three steps. */
+.accounting-process-grid > .accounting-process-step:nth-child(1)::before{background:#9bcfbb;margin-left:0;margin-right:0}
+.accounting-process-grid > .accounting-process-step:nth-child(2)::before{background:#55bca5;margin-left:auto;margin-right:auto}
+.accounting-process-grid > .accounting-process-step:nth-child(3)::before{background:#15998e;margin-left:auto;margin-right:0}
+
+/* Soft interactive circles in the closing consultation section. */
+.accounting-start{position:relative;isolation:isolate;overflow:hidden}
+.accounting-start>.wrap{position:relative;z-index:1}
+.accounting-start-orbits{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.accounting-start-orbit{position:absolute;display:block;right:-170px;top:50%;width:670px;height:670px;margin-top:-335px;border:1px solid #74d4c86b;border-radius:50%;transform:translate3d(var(--start-x,0px),var(--start-y,0px),0) scale(var(--start-sx,1),var(--start-sy,1));transition:transform .85s cubic-bezier(.18,.7,.2,1)}
+.accounting-start-orbit i{position:absolute;inset:0;border:1px solid #8ee1d22d;border-radius:50%;animation:accounting-orbit-breathe 18s ease-in-out infinite alternate}
+.accounting-start-orbit-b{right:-95px;width:510px;height:510px;margin-top:-255px;border-color:#79d9ca78}
+.accounting-start-orbit-b i{animation-duration:21s;animation-direction:alternate-reverse}
+.accounting-start-orbit-c{right:-18px;width:350px;height:350px;margin-top:-175px;border-color:#7edccc75}
+.accounting-start-orbit-c i{animation-duration:16s}
+@media(max-width:700px){.accounting-start-orbit{right:-220px;width:450px;height:450px;margin-top:-225px;opacity:.62}.accounting-start-orbit-b{right:-160px;width:340px;height:340px;margin-top:-170px}.accounting-start-orbit-c{right:-100px;width:235px;height:235px;margin-top:-118px}}
+@media(prefers-reduced-motion:reduce){.accounting-start-orbit,.accounting-start-orbit i{animation:none;transition:none;transform:none}}
+
+/* Decision support immediately after the price. */
+.accounting-price-action{display:inline-flex;align-items:center;gap:10px;margin-top:15px;color:#087f77;font-size:13px;font-weight:800;text-decoration:none;border-bottom:1px solid #087f77;padding-bottom:4px}
+.accounting-price-action:hover,.accounting-price-action:focus-visible{color:#10243c;border-color:#10243c}
+/* A transparent sample scenario, ready for Paul to verify. */
+.accounting-example{background:#f4f9f6}
+.accounting-example-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;align-items:start}
+.accounting-example-intro{padding-top:8px}
+.accounting-example-intro p:not(.eyebrow){max-width:390px;color:#526c78;font-size:16px}
+.accounting-example-label{display:inline-block;margin-top:21px;padding:8px 11px;border:1px solid #b9d9ca;border-radius:4px;color:#476c61;font-size:11px;font-weight:800;letter-spacing:.01em}
+.accounting-example-card{background:#fff;border:1px solid #d5e7dc;border-radius:8px;padding:30px 34px;box-shadow:0 16px 35px #153f3310}
+.accounting-example-card>div{display:grid;grid-template-columns:138px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid #dce9e1}
+.accounting-example-card>div:first-child{padding-top:0}
+.accounting-example-card span{color:#11887e;font-size:10px;font-weight:800;letter-spacing:.11em}
+.accounting-example-card p{margin:0;color:#526c78;font-size:14px;line-height:1.65}
+.accounting-example-card small{display:block;margin-top:17px;color:#6a7d7c;font-size:11px;line-height:1.5}
+.accounting-start-whatsapp{display:inline-block;margin:0 0 12px 16px;color:#087f77;font-size:13px;font-weight:800}
+@media(max-width:850px){.accounting-example-grid{grid-template-columns:1fr;gap:28px}.accounting-example-card>div{grid-template-columns:1fr;gap:7px}}
+@media(max-width:700px){.accounting-example-card{padding:24px 22px}.accounting-start-whatsapp{display:block;margin:2px 0 14px}}
+
+/* On laptop screens, the opening section occupies exactly the visible area below the site header. */
+@media (min-width:1000px) and (min-height:650px){
+  .accounting-hero{height:calc(100vh - var(--accounting-chrome-height,122px));min-height:0}
+  .accounting-hero-grid{min-height:0;flex:1 1 auto}
+  .accounting-hero-copy{align-self:center}
+}
+@supports (height:100svh){
+  @media (min-width:1000px) and (min-height:650px){
+    .accounting-hero{height:calc(100svh - var(--accounting-chrome-height,122px))}
+  }
+}
+@media (min-width:1000px) and (min-height:650px) and (max-height:850px){
+  .accounting-hero-copy{padding-top:16px;padding-bottom:16px}
+  .accounting-hero .service-breadcrumb{margin-bottom:16px}
+  .accounting-hero .eyebrow{margin-bottom:11px}
+  .accounting-hero h1{font-size:clamp(38px,4.2vw,58px);margin-bottom:17px}
+  .accounting-lede{font-size:16px;line-height:1.5}
+  .accounting-hero-actions{margin-top:20px}
+  .accounting-hero-note{margin-top:15px}
+  .accounting-proof-grid>div{padding-top:17px;padding-bottom:17px}
+}
+
+.accounting-scope-next{display:inline-flex;align-items:center;gap:10px;margin-top:27px;color:#087f77;font-size:13px;font-weight:800;text-decoration:none;border-bottom:1px solid #8dbbb0;padding-bottom:5px}
+.accounting-scope-next:hover{color:#0c5e59;border-bottom-color:currentColor}
+.accounting-scope-next:focus-visible{outline:3px solid #15998e;outline-offset:4px}
+#your-part{scroll-margin-top:88px}
+@media(max-width:700px){#your-part{scroll-margin-top:72px}}
+/* Shared, calm scope layout for the four service pages. */
+.service-scope{padding:76px 0;background:#fff}
+.service-scope-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(38px,6vw,85px);align-items:stretch}
+.service-scope .accounting-fit-intro{min-height:595px;padding:34px 37px;border-radius:9px 72px 9px 9px}
+.service-scope .accounting-fit-intro h2{max-width:390px}
+.service-scope-content{align-self:center}
+.service-scope-kicker{margin:0 0 8px;color:#16877f;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.service-scope-lede{margin:0 0 19px;color:#435e6b;font-size:15px;line-height:1.6}
+.service-scope-steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.service-scope-steps>li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:17px;align-items:start;padding:16px 19px;background:#f5faf7;border:1px solid #dbeae2;border-radius:7px}
+.service-scope-number{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#dff3e9;color:#087f77;font:800 12px Manrope,Arial,sans-serif}
+.service-scope-steps h3{margin:2px 0 9px;color:#10243c;font-size:17px;line-height:1.3}
+.service-scope-item+.service-scope-item{margin-top:10px;padding-top:10px;border-top:1px solid #dce9e2}
+.service-scope-item strong{display:block;margin-bottom:3px;color:#173649;font-size:13px;line-height:1.35}
+.service-scope-item p{margin:0;color:#58717b;font-size:12px;line-height:1.5}
+.service-scope-fee{display:grid;grid-template-columns:minmax(180px,.8fr) minmax(280px,1.4fr) auto;gap:30px;align-items:center;margin-top:24px;padding:23px 28px;background:#e8f5ee;border:0;border-left:3px solid #18a49a;border-radius:0 7px 7px 0}
+.service-scope-fee strong{font-size:clamp(20px,2vw,27px);white-space:normal}
+.service-scope-fee p{max-width:none;color:#4f6974;font-size:13px;line-height:1.55}
+.service-scope-fee .accounting-price-action{color:#087f77;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;border-bottom:1px solid #8dbbb0;padding-bottom:4px}
+.service-scope-fee .accounting-price-action:hover{color:#0c5e59;border-bottom-color:currentColor}
+@media(max-width:1050px){.service-scope-grid{gap:30px}.service-scope .accounting-fit-intro{min-height:620px;padding:28px 30px}.service-scope-fee{grid-template-columns:1fr 1.5fr;gap:18px}.service-scope-fee .accounting-price-action{grid-column:2;justify-self:start}}
+@media(max-width:700px){.service-scope{padding:52px 0}.service-scope-grid{grid-template-columns:1fr;gap:24px}.service-scope .accounting-fit-intro{min-height:305px;padding:25px 27px}.service-scope-lede{font-size:14px;margin-bottom:16px}.service-scope-steps>li{padding:15px 16px;gap:12px}.service-scope-fee{grid-template-columns:1fr;gap:9px;margin-top:18px;padding:20px 22px}.service-scope-fee .accounting-price-action{grid-column:auto;margin-top:4px}}
