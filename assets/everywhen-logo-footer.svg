@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Everywhen Advisory logo for dark backgrounds</title>
+  <desc id="desc">Rounded open e symbol and Everywhen Advisory wordmark in warm white and teal on a transparent background.</desc>
+  <g transform="translate(44 40)">
+    <path d="M208 126H53c3 48 37 79 81 79 30 0 52-10 70-27" fill="none" stroke="#F4FAF8" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M53 126c0-54 34-91 81-91 47 0 78 35 78 82v9" fill="none" stroke="#F4FAF8" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="209" cy="47" r="16" fill="#5DDED0"/>
+  </g>
+  <text x="321" y="166" font-family="Aptos Display, Avenir Next, Inter, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-4" fill="#F4FAF8">Everywhen</text>
+  <text x="326" y="219" font-family="Aptos, Avenir Next, Inter, Arial, sans-serif" font-size="31" font-weight="600" letter-spacing="9" fill="#7BE1D5">ADVISORY</text>
+</svg>

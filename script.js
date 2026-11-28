@@ -13,14 +13,6 @@ nav?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>setMo
 mobileScrim?.addEventListener('click',()=>setMobileNav(false));
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav?.classList.contains('open')){setMobileNav(false);toggle?.focus()}});
 window.addEventListener('resize',()=>{if(window.innerWidth>700&&nav?.classList.contains('open'))setMobileNav(false)});
-const chatButton=document.querySelector('.float-chat');const chatPanel=document.querySelector('#chat-panel');function setChat(open){chatPanel.hidden=!open;chatButton?.setAttribute('aria-expanded',String(open))}chatButton?.addEventListener('click',()=>setChat(chatPanel.hidden));document.querySelector('.chat-close')?.addEventListener('click',()=>setChat(false));document.querySelectorAll('[data-answer]').forEach(button=>button.addEventListener('click',()=>{const answers={services:'Paul helps with business accounting and tax, bookkeeping, BAS and payroll, tax planning and structure, catch-up and ATO matters, and business advisory. The right scope depends on your business.',fees:'Starting fees are shown on this page. Paul confirms eligibility, scope, any extra costs and the final fee in a written proposal after your free first consultation.',meeting:'Most services can be delivered online across Australia. In-person meetings may be available by arrangement at the Bundall office on the Gold Coast.'};document.querySelector('.chat-answer').textContent=answers[button.dataset.answer]||''}));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!chatPanel.hidden)setChat(false)});
-const reviewWidgetButton=document.querySelector('.review-widget-toggle');
-const reviewWidgetPanel=document.querySelector('#review-widget-panel');
-function setReviewWidget(open){reviewWidgetPanel.hidden=!open;reviewWidgetButton?.setAttribute('aria-expanded',String(open));if(open&&chatPanel&&!chatPanel.hidden)setChat(false)}
-reviewWidgetButton?.addEventListener('click',()=>setReviewWidget(reviewWidgetPanel.hidden));
-document.querySelector('.review-widget-close')?.addEventListener('click',()=>{setReviewWidget(false);reviewWidgetButton?.focus()});
-document.addEventListener('keydown',event=>{if(event.key==='Escape'&&reviewWidgetPanel&&!reviewWidgetPanel.hidden){setReviewWidget(false);reviewWidgetButton?.focus()}});
-
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   const imageObserver=new IntersectionObserver(entries=>{
     entries.forEach(entry=>{
