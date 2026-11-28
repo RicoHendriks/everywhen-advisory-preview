@@ -21,19 +21,6 @@ reviewWidgetButton?.addEventListener('click',()=>setReviewWidget(reviewWidgetPan
 document.querySelector('.review-widget-close')?.addEventListener('click',()=>{setReviewWidget(false);reviewWidgetButton?.focus()});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&reviewWidgetPanel&&!reviewWidgetPanel.hidden){setReviewWidget(false);reviewWidgetButton?.focus()}});
 
-const cookieBanner=document.querySelector('.cookie-banner');
-const noticeKey='everywhen-cookie-notice-v1';
-let noticeSeen=false;
-try{noticeSeen=localStorage.getItem(noticeKey)==='seen'}catch{}
-if(cookieBanner)cookieBanner.hidden=noticeSeen;
-document.querySelectorAll('[data-cookie-dismiss]').forEach(button=>button.addEventListener('click',()=>{
-  try{localStorage.setItem(noticeKey,'seen')}catch{}
-  if(cookieBanner)cookieBanner.hidden=true;
-}));
-document.querySelectorAll('.cookie-settings').forEach(button=>button.addEventListener('click',()=>{
-  if(cookieBanner){cookieBanner.hidden=false;cookieBanner.querySelector('button')?.focus()}
-}));
-
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   const imageObserver=new IntersectionObserver(entries=>{
     entries.forEach(entry=>{

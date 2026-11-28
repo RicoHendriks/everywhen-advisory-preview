@@ -407,3 +407,5 @@ footer{padding-bottom:120px}
 .home-about-arcs .home-arc-b{right:-120px;bottom:-160px;top:auto;border-color:#208f854a}
 @media(max-width:700px){.hero .orbit{opacity:.5}.home-arc{width:310px;height:310px;opacity:.55}.home-arc-b{width:220px;height:220px}.home-services-arcs .home-arc-a{right:-200px;top:-95px}.home-services-arcs .home-arc-b{right:-155px;top:-50px}.home-about-arcs .home-arc-a{right:-200px;bottom:-165px}.home-about-arcs .home-arc-b{right:-155px;bottom:-120px}}
 @media(prefers-reduced-motion:reduce){.hero .orbit,.home-arc{animation:none;transition:none;transform:none}}
+
+.cookie-banner{z-index:10000;max-height:min(65vh,420px);overflow-y:auto;overscroll-behavior:contain}.cookie-actions{align-items:stretch}.cookie-actions button{min-height:44px;min-width:92px;font-size:12px}.cookie-actions button:focus-visible{outline:3px solid #20aa9d;outline-offset:3px}@media(max-width:700px){.cookie-banner{padding-bottom:env(safe-area-inset-bottom,0px)}.cookie-banner-inner{padding-top:18px;padding-bottom:18px}.cookie-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cookie-actions button{width:100%;min-height:48px}}
