@@ -27,3 +27,5 @@
 @media(max-width:640px){.category-options{margin-right:0;padding-right:16px}.category-options span{padding:11px 14px}}
 
 .estimate-staff[hidden]{display:none}
+
+html,body{overflow-x:clip}
