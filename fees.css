@@ -11,22 +11,19 @@
 @media(prefers-reduced-motion:reduce){.fees-quote::before{transition:none;transform:none}}
 
 
-/* Published price categories */
-.fees-price-list{background:#fff}
-.fee-tabs{display:flex;gap:8px;overflow-x:auto;padding:3px 2px 15px;margin:0 0 23px;scrollbar-width:thin}
-.fee-tabs button{border:1px solid #d3dfdf;border-radius:999px;background:#fff;color:#10243c;padding:13px 18px;white-space:nowrap;font:800 12px/1.2 Manrope,Arial,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
-.fee-tabs button:hover{border-color:#0f7f78;transform:translateY(-2px)}
-.fee-tabs button[aria-selected="true"]{background:#10243c;border-color:#10243c;color:#fff}
-.fee-tabs button:focus-visible{outline:3px solid #69c7ba;outline-offset:2px}
-.fee-tab-panel{border:1px solid #dbe8e4;background:#f8fbfa;border-radius:20px;padding:clamp(20px,3vw,35px)}
-.fee-tab-panel[hidden]{display:none}
-.fee-tab-panel h3{font:800 clamp(23px,2.5vw,32px)/1.25 Manrope,Arial,sans-serif;margin:0 0 8px}
-.fee-tab-panel>p{color:#516b76;margin:0 0 20px}
-.fee-tab-panel table{width:100%;border-collapse:collapse;min-width:580px;font-size:14px}
-.fee-tab-panel th,.fee-tab-panel td{text-align:left;padding:14px 17px;border-bottom:1px solid #dbe8e4}
-.fee-tab-panel thead{background:#eaf4f0}
-.fee-tab-panel tbody tr:last-child>*{border-bottom:0}
-.fee-tab-panel tbody th{font-weight:700}
-.fee-tab-panel tbody td{font-weight:700;color:#0d706d}
-.fees-price-list .fees-callout{margin-top:25px}
-@media(max-width:640px){.fee-tabs{margin-right:-20px;padding-right:20px}.fee-tabs button{padding:11px 14px}.fee-tab-panel table{min-width:520px}}
+
+/* Six calculator categories */
+.estimate-category{grid-column:1/-1;border:0;margin:0;padding:0}
+.estimate-category legend{font:800 13px Manrope,Arial,sans-serif;color:#10243c;margin:0 0 13px}
+.category-options{flex-wrap:nowrap;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:thin}
+.category-options label{flex:none}
+.category-options span{border-radius:999px;padding:13px 18px;white-space:nowrap}
+.category-options input:checked+span{background:#10243c;border-color:#10243c;color:#fff}
+.estimate-select{border-top:1px solid #e0eae5;padding-top:20px;margin-bottom:22px}
+.estimate-select[hidden]{display:none}
+.estimate-select label{display:block;font:800 13px Manrope,Arial,sans-serif;margin-bottom:10px}
+.estimate-select select{width:100%;border:1px solid #cadbd8;border-radius:9px;background:#fff;color:#10243c;padding:12px;font:700 14px 'DM Sans',Arial,sans-serif}
+.estimate-select p{font-size:12px;color:#60777c}
+@media(max-width:640px){.category-options{margin-right:-20px;padding-right:20px}.category-options span{padding:11px 14px}}
+
+.estimate-staff[hidden]{display:none}
