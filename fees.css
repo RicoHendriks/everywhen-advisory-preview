@@ -13,9 +13,9 @@
 
 
 /* Six calculator categories */
-.estimate-category{grid-column:1/-1;border:0;margin:0;padding:0}
+.fees-estimator>*{min-width:0}.estimate-category{grid-column:1/-1;border:0;margin:0;padding:0;width:100%;min-width:0;box-sizing:border-box}
 .estimate-category legend{font:800 13px Manrope,Arial,sans-serif;color:#10243c;margin:0 0 13px}
-.category-options{flex-wrap:nowrap;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:thin}
+.category-options{flex-wrap:nowrap;overflow-x:auto;max-width:100%;width:100%;box-sizing:border-box;padding:2px 2px 12px;scrollbar-width:thin}
 .category-options label{flex:none}
 .category-options span{border-radius:999px;padding:13px 18px;white-space:nowrap}
 .category-options input:checked+span{background:#10243c;border-color:#10243c;color:#fff}
@@ -24,6 +24,6 @@
 .estimate-select label{display:block;font:800 13px Manrope,Arial,sans-serif;margin-bottom:10px}
 .estimate-select select{width:100%;border:1px solid #cadbd8;border-radius:9px;background:#fff;color:#10243c;padding:12px;font:700 14px 'DM Sans',Arial,sans-serif}
 .estimate-select p{font-size:12px;color:#60777c}
-@media(max-width:640px){.category-options{margin-right:-20px;padding-right:20px}.category-options span{padding:11px 14px}}
+@media(max-width:640px){.category-options{margin-right:0;padding-right:16px}.category-options span{padding:11px 14px}}
 
 .estimate-staff[hidden]{display:none}
