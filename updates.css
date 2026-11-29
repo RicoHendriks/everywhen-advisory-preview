@@ -439,3 +439,5 @@ footer{padding-bottom:120px}
 .policy-page[data-arc-field]>.ambient-arc i:nth-child(2){border-color:rgba(25,163,151,.12)}
 @media(max-width:700px){[data-arc-field]>.ambient-arc i{right:-125px;width:360px;height:360px;margin-top:-180px}[data-arc-field]>.ambient-arc i:nth-child(2){right:-55px;width:255px;height:255px;margin-top:-128px}[data-arc-side="left"]>.ambient-arc i,.policy-page[data-arc-field]>.ambient-arc-policy-lower i{left:-125px;right:auto}[data-arc-side="left"]>.ambient-arc i:nth-child(2),.policy-page[data-arc-field]>.ambient-arc-policy-lower i:nth-child(2){left:-55px;right:auto}}
 @media(prefers-reduced-motion:reduce){[data-arc-field]>.ambient-arc i{transition:none;transform:none}}
+
+.review-widget[hidden]{display:none!important}
