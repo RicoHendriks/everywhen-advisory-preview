@@ -283,7 +283,7 @@
 /* Decision support immediately after the price. */
 .accounting-price-action{display:inline-flex;align-items:center;gap:10px;margin-top:15px;color:#087f77;font-size:13px;font-weight:800;text-decoration:none;border-bottom:1px solid #087f77;padding-bottom:4px}
 .accounting-price-action:hover,.accounting-price-action:focus-visible{color:#10243c;border-color:#10243c}
-/* A transparent sample scenario, ready for Paul to verify. */
+/* Business question section. */
 .accounting-example{background:#f4f9f6}
 .accounting-example-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:9%;align-items:start}
 .accounting-example-intro{padding-top:8px}
