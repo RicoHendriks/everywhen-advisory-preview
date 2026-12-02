@@ -1,0 +1,3 @@
+#enquiry-status[data-state="error"]{color:#7f2630!important;background:#fff0f1;border:1px solid #e8bbc1}
+#enquiry-form .form-submit:disabled{opacity:.68;cursor:wait}
+.form-honeypot{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden!important;pointer-events:none!important}
