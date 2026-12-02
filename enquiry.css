@@ -1,3 +1,10 @@
 #enquiry-status[data-state="error"]{color:#7f2630!important;background:#fff0f1;border:1px solid #e8bbc1}
 #enquiry-form .form-submit:disabled{opacity:.68;cursor:wait}
 .form-honeypot{position:absolute!important;width:1px!important;height:1px!important;opacity:0!important;overflow:hidden!important;pointer-events:none!important}
+#enquiry-form .form-actions{display:grid;grid-template-columns:1fr;gap:12px}
+#enquiry-form .form-actions .btn{width:100%;margin:0;justify-content:center;cursor:pointer}
+#enquiry-form .form-actions [hidden]{display:none!important}
+#enquiry-form[data-email-ready="true"] .form-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+#enquiry-form[data-email-ready="true"] .form-whatsapp{background:#fff;color:#10243c;border:1px solid #bccfc9}
+#enquiry-form[data-email-ready="true"] .form-whatsapp:hover{background:#eef7f4}
+@media(max-width:680px){#enquiry-form[data-email-ready="true"] .form-actions{grid-template-columns:1fr}}
