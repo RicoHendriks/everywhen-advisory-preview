@@ -6,5 +6,6 @@
 #enquiry-form .form-actions [hidden]{display:none!important}
 #enquiry-form[data-email-ready="true"] .form-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
 #enquiry-form[data-email-ready="true"] .form-whatsapp{background:#fff;color:#10243c;border:1px solid #bccfc9}
+#enquiry-form[data-email-ready="true"] .form-whatsapp span{color:#168f87}
 #enquiry-form[data-email-ready="true"] .form-whatsapp:hover{background:#eef7f4}
 @media(max-width:680px){#enquiry-form[data-email-ready="true"] .form-actions{grid-template-columns:1fr}}
