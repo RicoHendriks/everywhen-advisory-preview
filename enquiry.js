@@ -3,9 +3,15 @@
   if (!form) return;
 
   const status = form.querySelector('#enquiry-status');
-  const button = form.querySelector('button[type="submit"]');
-  if (!status || !button) return;
-  const endpoint = form.dataset.formspreeEndpoint;
+  const emailButton = form.querySelector('.form-email-submit');
+  const whatsappButton = form.querySelector('.form-whatsapp');
+  if (!status || !emailButton || !whatsappButton) return;
+  const endpoint = form.dataset.formspreeEndpoint || '';
+  const emailReady = /^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(endpoint);
+  if (emailReady) {
+    emailButton.hidden = false;
+    form.dataset.emailReady = 'true';
+  }
 
   const showStatus = (message, state) => {
     status.hidden = !message;
@@ -14,9 +20,8 @@
     if (message) status.focus();
   };
 
-  if (!endpoint) {
-    form.addEventListener('submit', event => {
-      event.preventDefault();
+  const openWhatsApp = () => {
+      if (!form.reportValidity()) return;
       const data = new FormData(form);
       const lines = ['Hi Paul, I would like to arrange a free 15-minute first conversation.'];
       for (const [field, label] of [
@@ -36,21 +41,21 @@
       link.textContent = 'Open WhatsApp again';
       status.append(link);
       window.open(url, '_blank', 'noopener');
-    });
-    return;
-  }
+  };
 
-  const originalLabel = button.innerHTML;
+  whatsappButton.addEventListener('click', openWhatsApp);
+
+  const originalLabel = emailButton.innerHTML;
   form.addEventListener('submit', async event => {
     event.preventDefault();
-    if (!form.reportValidity()) return;
-    if (!/^https:\/\/formspree\.io\/f\/[a-zA-Z0-9]+$/.test(endpoint)) {
-      showStatus('This form is unavailable. Please email info@everywhenadvisory.com.au or call 0400 352 058.', 'error');
+    if (!emailReady) {
+      openWhatsApp();
       return;
     }
+    if (!form.reportValidity()) return;
 
-    button.disabled = true;
-    button.textContent = 'Sending…';
+    emailButton.disabled = true;
+    emailButton.textContent = 'Sending…';
     showStatus('', '');
     const data = new FormData(form);
     data.set('subject', 'Free consultation enquiry | Everywhen Advisory');
@@ -66,8 +71,8 @@
     } catch {
       showStatus('Your request was not sent. Please try again or email info@everywhenadvisory.com.au.', 'error');
     } finally {
-      button.disabled = false;
-      button.innerHTML = originalLabel;
+      emailButton.disabled = false;
+      emailButton.innerHTML = originalLabel;
     }
   });
 })();
