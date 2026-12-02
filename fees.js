@@ -64,7 +64,7 @@
       const parts = ['Accounting & tax ' + money(base) + '/month'];
       if (bookFee) parts.push('bookkeeping ' + money(bookFee) + '/month');
       if (payroll.employees) parts.push('extra payroll approx. ' + money(payroll.monthly) + '/month');
-      setResult(money(base + bookFee + payroll.monthly), 'indicative monthly total + GST', parts.join(' · '),
+      setResult(money(base + bookFee + payroll.monthly), 'starting monthly total + GST', parts.join(' · '),
         bookFee
           ? 'This adds the published fees before any overlapping BAS work is removed. Extra payroll is A$27 per employee per pay run. Paul confirms the final combined scope and fee in writing.'
           : 'Extra payroll is A$27 per employee per pay run. This is a monthly equivalent; Paul confirms the exact scope and fee in writing.');
@@ -89,7 +89,7 @@
       const payroll = payrollFee();
       const parts = ['Bookkeeping ' + money(base) + '/month'];
       if (payroll.employees) parts.push('extra payroll approx. ' + money(payroll.monthly) + '/month');
-      setResult(money(base + payroll.monthly), 'indicative monthly total + GST', parts.join(' · '),
+      setResult(money(base + payroll.monthly), 'starting monthly total + GST', parts.join(' · '),
         'Extra payroll is A$27 per employee per pay run beyond one or two directors. Annual accounts and tax returns are separate unless agreed in writing.');
       return;
     }
