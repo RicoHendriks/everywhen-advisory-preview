@@ -24,3 +24,38 @@
 @media(max-width:700px){.legacy-page .auto-hero{min-height:0}.legacy-page .auto-hero h1{font-size:clamp(35px,8.8vw,48px)}.legacy-page .auto-hero-media{height:260px}.legacy-page .auto-question-grid article{min-height:0}.legacy-sector-links{gap:9px}.legacy-sector-links a{min-height:60px;padding:14px;font-size:12px}}
 @media(max-width:400px){.legacy-sector-links{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.legacy-sector-links a,.legacy-sectors::after{transition:none}}
+.legacy-article{overflow:hidden;color:#10243c}
+.legacy-article .eyebrow{color:#168f87}
+.legacy-article-hero{position:relative;padding:70px 0 74px;background:radial-gradient(circle at 88% 20%,#dcefe8,transparent 35%),linear-gradient(115deg,#f1f8f5,#f9fbf9)}
+.legacy-article-hero::after{content:"";position:absolute;right:-11%;bottom:-65%;width:min(60vw,760px);aspect-ratio:1;border:1px solid #a6dbce;border-radius:50%;pointer-events:none}
+.legacy-article-hero .wrap{position:relative;z-index:1;max-width:1180px}
+.legacy-article-back{display:inline-block;margin-bottom:43px;color:#087f77;font-size:12px;font-weight:800;text-decoration:none}
+.legacy-article h1{max-width:850px;margin:12px 0 20px;font:800 clamp(38px,4.6vw,65px)/1.1 Manrope,Arial,sans-serif;letter-spacing:-.05em}
+.legacy-article-lead{max-width:760px;margin:0;color:#4f6570;font-size:19px;line-height:1.65}
+.legacy-article-meta{margin-top:27px;color:#628078;font-size:12px;font-weight:700}
+.legacy-article-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.65fr);gap:8%;align-items:start;padding-top:74px;padding-bottom:90px}
+.legacy-article-body section+section{margin-top:45px;padding-top:39px;border-top:1px solid #dce8e2}
+.legacy-article-body h2{margin:0 0 17px;font:800 clamp(27px,2.6vw,36px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-.045em}
+.legacy-article-body p,.legacy-article-body li{color:#526a76;font-size:16px;line-height:1.8}
+.legacy-article-body p{margin:0 0 17px}
+.legacy-article-body ul{margin:10px 0 20px;padding-left:22px}
+.legacy-article-body li+li{margin-top:8px}
+.legacy-article-body li::marker{color:#168f87}
+.legacy-article-body a{color:#087f77;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+.legacy-article-note{margin-top:50px;padding:24px 28px;background:#eef6f1;border-left:3px solid #1aa79c;border-radius:0 8px 8px 0}
+.legacy-article-note strong{font:800 16px Manrope,Arial,sans-serif}
+.legacy-article-note p{margin:8px 0 0;font-size:14px}
+.legacy-article-aside{position:sticky;top:125px;overflow:hidden;background:#10243c;color:#fff;border-radius:10px;box-shadow:0 20px 40px #10243c18}
+.legacy-article-aside img{display:block;width:100%;height:230px;object-fit:cover;object-position:center 20%}
+.legacy-article-aside>div{padding:27px 28px 30px}
+.legacy-article-aside span{color:#8dded2;font-size:10px;font-weight:800;letter-spacing:.13em}
+.legacy-article-aside h2{margin:11px 0;font:800 25px/1.2 Manrope,Arial,sans-serif;letter-spacing:-.04em}
+.legacy-article-aside p{color:#c6d9db;font-size:14px;line-height:1.65}
+.legacy-article-aside .btn{width:100%;margin-top:10px;text-align:center;background:#e6f4ec;color:#10243c}
+.legacy-article-service{display:block;margin-top:18px;color:#91ded3;font-size:12px;font-weight:800}
+.legacy-article-more{padding:70px 0;background:#eaf4f0}
+.legacy-article-more h2{margin:10px 0 24px;font:800 clamp(28px,3vw,39px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-.045em}
+.legacy-article-links{display:flex;flex-wrap:wrap;gap:12px}
+.legacy-article-links a{padding:14px 19px;background:#fff;border:1px solid #d5e7df;border-radius:6px;color:#087f77;font-size:13px;font-weight:800;text-decoration:none}
+@media(max-width:850px){.legacy-article-layout{grid-template-columns:1fr;gap:45px}.legacy-article-aside{position:static;display:grid;grid-template-columns:220px 1fr}.legacy-article-aside img{height:100%}}
+@media(max-width:600px){.legacy-article-hero{padding:35px 0 46px}.legacy-article-back{margin-bottom:28px}.legacy-article h1{font-size:clamp(34px,8.5vw,47px)}.legacy-article-lead{font-size:16px}.legacy-article-layout{padding-top:48px;padding-bottom:60px}.legacy-article-body section+section{margin-top:32px;padding-top:28px}.legacy-article-body p,.legacy-article-body li{font-size:15px}.legacy-article-aside{display:block}.legacy-article-aside img{height:210px}.legacy-article-more{padding:50px 0}}
