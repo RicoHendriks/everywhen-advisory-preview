@@ -13,6 +13,7 @@
 .legacy-page .auto-start-card>span{display:block;margin-bottom:12px;color:#148b83;font-size:10px;font-weight:800;letter-spacing:.13em}
 .legacy-page .auto-service-grid a{min-height:176px}
 .legacy-articles .auto-hero-media img{object-position:center 24%}
+.legacy-not-found .auto-hero-media img{object-position:center 10%}
 .legacy-articles .auto-hero-grid{padding-bottom:28px}
 .legacy-sectors{position:relative;overflow:hidden;background:#eaf4f0}
 .legacy-sectors::after{content:"";position:absolute;right:-12%;bottom:-45%;width:min(56vw,680px);aspect-ratio:1;border:1px solid #a7dccc;border-radius:50%;pointer-events:none;transform:translate(var(--arc-x,0px),var(--arc-y,0px));transition:transform .4s ease}
