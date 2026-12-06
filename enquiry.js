@@ -67,7 +67,7 @@
       });
       if (!response.ok) throw new Error('Submission was not accepted');
       form.reset();
-      showStatus('Thanks — your request has been submitted. Paul normally replies within one business day. This does not book an appointment instantly.', 'success');
+      showStatus('Thanks — your request has been received. Paul normally replies within one business day. This does not book an appointment instantly.', 'success');
     } catch {
       showStatus('Your request was not sent. Please try again or email info@everywhenadvisory.com.au.', 'error');
     } finally {
