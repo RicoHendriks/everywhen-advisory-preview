@@ -1,0 +1,25 @@
+.legacy-page .auto-hero{min-height:640px}
+.legacy-page .auto-hero h1{font-size:clamp(39px,4.4vw,62px)}
+.legacy-page .auto-hero-media{height:clamp(350px,48vh,500px)}
+.legacy-page .auto-hero-media img{object-position:center}
+.legacy-medical .auto-hero-media img{object-position:49% 35%}
+.legacy-hospitality .auto-hero-media img{object-position:52% 38%}
+.legacy-page .auto-question-grid article{min-height:230px}
+.legacy-page .auto-question-grid article>span{display:block;color:#148b83;font-size:10px;font-weight:800;letter-spacing:.13em}
+.legacy-page .auto-question-grid h3{margin-top:24px}
+.legacy-page .auto-why{overflow:hidden}
+.legacy-page .auto-why-media{margin:0}
+.legacy-page .auto-why-media img{object-position:center 25%}
+.legacy-page .auto-start-card>span{display:block;margin-bottom:12px;color:#148b83;font-size:10px;font-weight:800;letter-spacing:.13em}
+.legacy-page .auto-service-grid a{min-height:176px}
+.legacy-articles .auto-hero-media img{object-position:center 24%}
+.legacy-articles .auto-hero-grid{padding-bottom:28px}
+.legacy-sectors{position:relative;overflow:hidden;background:#eaf4f0}
+.legacy-sectors::after{content:"";position:absolute;right:-12%;bottom:-45%;width:min(56vw,680px);aspect-ratio:1;border:1px solid #a7dccc;border-radius:50%;pointer-events:none;transform:translate(var(--arc-x,0px),var(--arc-y,0px));transition:transform .4s ease}
+.legacy-sector-links{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.legacy-sector-links a{display:flex;align-items:center;min-height:72px;padding:18px 20px;background:#fff;border:1px solid #d5e7df;border-radius:8px;color:#10243c;text-decoration:none;font:800 14px/1.35 Manrope,Arial,sans-serif;transition:transform .2s ease,box-shadow .2s ease}
+.legacy-sector-links a:hover{transform:translateY(-3px);box-shadow:0 12px 24px #113f3114}
+@media(max-width:900px){.legacy-sector-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.legacy-page .auto-hero{min-height:0}.legacy-page .auto-hero h1{font-size:clamp(35px,8.8vw,48px)}.legacy-page .auto-hero-media{height:260px}.legacy-page .auto-question-grid article{min-height:0}.legacy-sector-links{gap:9px}.legacy-sector-links a{min-height:60px;padding:14px;font-size:12px}}
+@media(max-width:400px){.legacy-sector-links{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.legacy-sector-links a,.legacy-sectors::after{transition:none}}
